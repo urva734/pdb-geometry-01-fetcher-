@@ -3,8 +3,10 @@
 A Python console tool that downloads 3 curated PDB structures needed for the full PDB Geometry series (Projects 1-4) and generates a validation plot.
 # PDB Geometry Series - Python Toolkit
 A complete 4-module bioinformatics suite built in Python to parse and validate protein structures.
+
 **Validated on:** 1AKI Lysozyme (129aa, RCSB PDB)  
 **Core Focus:** Understanding protein backbone geometry from first principles.
+
 **Approach:** No file was accepted without a geometry check. Every PDB was verified for ATOM count, file size, and coordinate integrity before it was marked ready for Projects 2-4.
 >
 If the coordinates failed, the structure failed.
