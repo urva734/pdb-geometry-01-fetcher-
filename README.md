@@ -7,6 +7,7 @@ A complete 4-module bioinformatics suite built in Python to parse and validate p
 **Core Focus:** Understanding protein backbone geometry from first principles.
 
 **Approach:** No file was accepted without a geometry check. Every PDB was verified for ATOM count, file size, and coordinate integrity before it was marked ready for Projects 2-4.
+
 If the coordinates failed, the structure failed.
 ## ✅ Verified Against
 **RCSB PDB:** 1AKI (Lysozyme) | 4HHB (Hemoglobin) | 1PWC (DD-peptidase)
