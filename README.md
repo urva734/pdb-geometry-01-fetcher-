@@ -83,3 +83,4 @@ main.py - Fetcher + plot code
 - [ ] Calculate download speed and time
 - [ ] Export results to CSV for data analysis
 - [ ] Add support for large batch downloads (100+ PDBs)
+- [ ] Extend coordinate checks to bond-length validation in Project 02
